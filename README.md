@@ -72,11 +72,13 @@ With `--refine-joints limbs`, each video gets its own directory in the selected 
 
 ## Acknowledgments and license
 
-We thank the [GVHMR team](https://zju3dv.github.io/gvhmr/) for releasing their [SIGGRAPH Asia 2024 implementation](https://github.com/zju3dv/GVHMR) and pretrained checkpoints. This derivative retains the [GVHMR license](LICENSE) for educational, research, and non-profit use. Follow the terms for all separately downloaded checkpoints and body models.
+We thank the [GVHMR team](https://github.com/zju3dv/GVHMR) for releasing the SIGGRAPH Asia 2024 implementation and pretrained checkpoints that this codebase builds on. We thank the [ViTPose team](https://github.com/ViTAE-Transformer/ViTPose) for the 2D pose estimator and the [4D-Humans team](https://github.com/shubham-goel/4D-Humans) for HMR 2.0. We also thank the [WHAM](https://github.com/yohanshin/WHAM) and [GENMO](https://research.nvidia.com/labs/dair/genmo/) teams for making their motion capture methods available for evaluation.
+
+This derivative retains the [GVHMR license](LICENSE) for educational, research, and non-profit use. Follow the terms for all separately downloaded checkpoints and body models.
 
 ## Citation
 
-Please cite LimbSolver and GVHMR when using this release.
+Please cite LimbSolver when using this release.
 
 ```bibtex
 @inproceedings{limbsolver2027,
@@ -84,12 +86,5 @@ Please cite LimbSolver and GVHMR when using this release.
   author = {Zhang, Yongchang and Ouyang, Yun and Bai, Bing and Lin, Zhaowen and Zhang, Haiyang and Ming, Anlong},
   booktitle = {Proceedings of the AAAI Conference on Artificial Intelligence},
   year = {2027}
-}
-
-@inproceedings{shen2024gvhmr,
-  title = {World-Grounded Human Motion Recovery via Gravity-View Coordinates},
-  author = {Shen, Zehong and Pi, Huaijin and Xia, Yan and Cen, Zhi and Peng, Sida and Hu, Zechen and Bao, Hujun and Hu, Ruizhen and Zhou, Xiaowei},
-  booktitle = {SIGGRAPH Asia Conference Proceedings},
-  year = {2024}
 }
 ```
