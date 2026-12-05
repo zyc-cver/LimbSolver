@@ -16,85 +16,80 @@
   <meta name="citation_conference_title" content="AAAI Conference on Artificial Intelligence">
   <meta name="citation_pdf_url" content="https://zyc-cver.github.io/LimbSolver/assets/paper.pdf">
   <link rel="canonical" href="https://zyc-cver.github.io/LimbSolver/">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=2">
   <script src="site.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#content">Skip to content</a>
   <header class="top">
     <nav class="wrap nav" aria-label="Project navigation">
-      <a class="wordmark" href="./"><span class="mark" aria-hidden="true"></span>LimbSolver</a>
+      <a class="wordmark" href="./">LimbSolver</a>
       <div class="nav-links">
         <a href="#demo">Demo</a>
         <a href="#method">Method</a>
+        <a href="#results">Results</a>
         <a href="#citation">Citation</a>
       </div>
     </nav>
   </header>
 
   <main id="content">
-    <section class="hero">
-      <div class="wrap hero-inner">
-        <p class="venue">Accepted at AAAI 2027</p>
-        <h1>When <em>Left</em> Looks <em>Right</em><span class="sr-only">: A Plug-and-Play Solver to Correct Limb-Swapping Errors in Monocular Human Motion Capture</span></h1>
-        <p class="subtitle" aria-hidden="true">A Plug-and-Play Solver to Correct Limb-Swapping Errors in Monocular Human Motion Capture</p>
-        <p class="authors">
-          <span><a href="https://openreview.net/profile?id=~Yongchang_zhang1">Yongchang Zhang</a><sup>*</sup></span>
-          <span><a href="https://openreview.net/profile?id=~Yun_Ouyang1">Yun Ouyang</a><sup>*</sup></span>
-          <span><a href="https://openreview.net/profile?id=~Bing_Bai5">Bing Bai</a></span>
-          <span><a href="https://openreview.net/profile?id=~Zhaowen_Lin1">Zhaowen Lin</a></span>
-          <span><a href="https://openreview.net/profile?id=~Haiyang_Zhang2">Haiyang Zhang</a></span>
-          <span><a href="https://openreview.net/profile?id=~Anlong_Ming1">Anlong Ming</a><sup>†</sup></span>
-        </p>
-        <p class="affiliation">Beijing Key Laboratory of Internet of Things and Intelligent Computing<br>Beijing University of Posts and Telecommunications</p>
-        <p class="notes"><sup>*</sup> Equal contribution <span aria-hidden="true">·</span> <sup>†</sup> Corresponding author</p>
-        <div class="actions">
-          <a class="button primary" href="assets/paper.pdf">Paper</a>
-          <a class="button" href="https://github.com/zyc-cver/LimbSolver">GitHub Code</a>
-          <a class="button" href="assets/supplement.pdf">Supplement</a>
-          <a class="button" href="#demo">Watch Demo</a>
-        </div>
-      </div>
-    </section>
+    <header class="wrap hero">
+      <h1>When Left Looks Right<span class="subtitle"><span class="sr-only">: </span>A Plug-and-Play Solver to Correct Limb-Swapping Errors in Monocular Human Motion Capture</span></h1>
+      <p class="authors">
+        <span><a href="https://openreview.net/profile?id=~Yongchang_zhang1">Yongchang Zhang</a><sup>*</sup></span>
+        <span><a href="https://openreview.net/profile?id=~Yun_Ouyang1">Yun Ouyang</a><sup>*</sup></span>
+        <span><a href="https://openreview.net/profile?id=~Bing_Bai5">Bing Bai</a></span>
+        <span><a href="https://openreview.net/profile?id=~Zhaowen_Lin1">Zhaowen Lin</a></span>
+        <span><a href="https://openreview.net/profile?id=~Haiyang_Zhang2">Haiyang Zhang</a></span>
+        <span><a href="https://openreview.net/profile?id=~Anlong_Ming1">Anlong Ming</a><sup>†</sup></span>
+      </p>
+      <p class="affiliation">Beijing Key Laboratory of Internet of Things and Intelligent Computing<br>Beijing University of Posts and Telecommunications</p>
+      <p class="notes"><sup>*</sup> Equal contribution <span aria-hidden="true">·</span> <sup>†</sup> Corresponding author</p>
+      <p class="venue">Accepted at AAAI 2027</p>
+      <nav class="actions" aria-label="Project resources">
+        <a class="button" href="assets/paper.pdf">Paper</a>
+        <a class="button" href="https://github.com/zyc-cver/LimbSolver">Code</a>
+        <a class="button" href="assets/supplement.pdf">Supplement</a>
+        <a class="button" href="#demo">Video</a>
+      </nav>
+    </header>
 
-    <section class="wrap demoblock" id="demo" aria-labelledby="demo-heading">
-      <div class="heading split">
-        <h2 id="demo-heading">Video demonstration</h2>
-        <a href="assets/limbsolver-demo.mp4">Open MP4</a>
-      </div>
-      <video class="feature-video" controls playsinline preload="metadata" poster="assets/demo-poster.jpg" aria-label="LimbSolver comparison demonstration">
-        <source src="assets/limbsolver-demo.mp4" type="video/mp4">
-        <a href="assets/limbsolver-demo.mp4">Open the LimbSolver demonstration video</a>
-      </video>
-      <p class="caption">The demo compares LimbSolver with commercial and academic motion capture systems on sequences with left–right limb swaps.</p>
+    <section class="wrap" id="demo" aria-labelledby="demo-heading">
+      <h2 class="sr-only" id="demo-heading">Video demonstration</h2>
+      <figure class="demoblock">
+        <video class="feature-video" controls playsinline preload="metadata" poster="assets/demo-poster.jpg" aria-label="LimbSolver comparison demonstration">
+          <source src="assets/limbsolver-demo.mp4" type="video/mp4">
+          <a href="assets/limbsolver-demo.mp4">Open the LimbSolver demonstration video</a>
+        </video>
+        <figcaption class="caption">Comparisons with commercial and academic motion capture systems on sequences with left–right limb swaps. <a href="assets/limbsolver-demo.mp4">Open MP4</a></figcaption>
+      </figure>
     </section>
 
     <section class="wrap section" id="abstract" aria-labelledby="abstract-heading">
-      <div class="abstract">
-        <div class="heading"><h2 id="abstract-heading">Abstract</h2></div>
-        <p>Monocular human motion capture can confuse the left and right limbs when image evidence is weak, such as during self-occlusion or at low resolution. LimbSolver uses primary and secondary peaks in 2D pose heatmaps to locate potentially affected frames. It generates candidate corrections over short temporal windows and evaluates them with a pretrained temporal motion model to recover consistent limb identities. Experiments on 3DPW, EMDB, AIST++, and limb-swapping videos (LSV) show that the solver improves motion in affected frames while preserving motion quality in unaffected frames.</p>
-      </div>
-      <figure class="paper-figure">
-        <a href="assets/teaser.png"><img src="assets/teaser.png" alt="Four monocular motion capture pipelines and their outputs. The LimbSolver pipeline maintains plausible left and right limb hypotheses and selects a corrected motion." loading="lazy"></a>
-        <figcaption>Comparison with smoothing, temporal optimization, and temporal regression. LimbSolver targets the affected frames and selects a correction using temporal consistency.</figcaption>
-      </figure>
+      <div class="heading"><h2 id="abstract-heading">Abstract</h2></div>
+      <p class="reading">Monocular human motion capture can confuse the left and right limbs when image evidence is weak, such as during self-occlusion or at low resolution. LimbSolver uses primary and secondary peaks in 2D pose heatmaps to locate potentially affected frames. It generates candidate corrections over short temporal windows and evaluates them with a pretrained temporal motion model to recover consistent limb identities. Experiments on 3DPW, EMDB, AIST++, and limb-swapping videos (LSV) show that the solver improves motion in affected frames while preserving motion quality in unaffected frames.</p>
     </section>
 
     <section class="wrap section" id="method" aria-labelledby="method-heading">
       <div class="heading"><h2 id="method-heading">How LimbSolver works</h2></div>
+      <figure class="paper-figure">
+        <a href="assets/method.png"><img src="assets/method.png" alt="LimbSolver pipeline with heatmap-based limb swap locating, dynamic programming over 2D keypoint candidates, and 3D motion consistency selection." loading="lazy"></a>
+        <figcaption>LimbSolver integrates with a temporal regression pipeline at inference time.</figcaption>
+      </figure>
       <div class="steps">
         <article><h3>Locate limb swaps</h3><p>Use the confidence of the two strongest pose heatmap peaks to locate time windows that may contain a left–right mix-up.</p></article>
         <article><h3>Generate corrections</h3><p>Use dynamic programming to keep the top <em>K</em> sequences drawn from primary, secondary, and left–right-swapped keypoints.</p></article>
         <article><h3>Select consistent motion</h3><p>Rank the reconstructed 3D motions using reprojection and acceleration costs. The release uses the pretrained GVHMR backbone.</p></article>
       </div>
-      <figure class="paper-figure">
-        <a href="assets/method.png"><img src="assets/method.png" alt="LimbSolver pipeline with heatmap-based limb swap locating, dynamic programming over 2D keypoint candidates, and 3D motion consistency selection." loading="lazy"></a>
-        <figcaption>LimbSolver integrates with a temporal regression pipeline at inference time.</figcaption>
-      </figure>
     </section>
 
     <section class="wrap section" id="results" aria-labelledby="results-heading">
       <div class="heading"><h2 id="results-heading">Qualitative comparisons</h2></div>
+      <figure class="paper-figure overview">
+        <a href="assets/teaser.png"><img src="assets/teaser.png" alt="Four monocular motion capture pipelines and their outputs. The LimbSolver pipeline maintains plausible left and right limb hypotheses and selects a corrected motion." loading="lazy"></a>
+        <figcaption>Comparison with smoothing, temporal optimization, and temporal regression. LimbSolver targets the affected frames and selects a correction using temporal consistency.</figcaption>
+      </figure>
       <div class="results">
         <figure class="paper-figure">
           <a href="assets/motion-correction.png"><img src="assets/motion-correction.png" alt="Six frames showing leg swaps in ViTPose and GVHMR and the correction produced by GVHMR with LimbSolver." loading="lazy"></a>
@@ -109,8 +104,8 @@
     </section>
 
     <section class="wrap section" aria-labelledby="samples-heading">
-      <div class="heading split"><h2 id="samples-heading">Test videos</h2><a href="https://github.com/zyc-cver/LimbSolver#run-the-included-test-videos">Run the examples</a></div>
-      <p class="section-intro">These three input clips are included in the code release.</p>
+      <div class="heading"><h2 id="samples-heading">Test videos</h2></div>
+      <p class="section-intro">These three input clips are included in the code release. <a href="https://github.com/zyc-cver/LimbSolver#run-the-included-test-videos">Run the examples</a>.</p>
       <div class="samples">
         <figure><video controls playsinline preload="none" poster="assets/sample-0189.jpg" aria-label="Input test clip 0189"><source src="assets/sample-0189.mp4" type="video/mp4"></video><figcaption><a href="https://github.com/zyc-cver/LimbSolver/blob/main/videos/0189.mp4">0189.mp4</a></figcaption></figure>
         <figure><video controls playsinline preload="none" poster="assets/sample-028.jpg" aria-label="Input test clip 028"><source src="assets/sample-028.mp4" type="video/mp4"></video><figcaption><a href="https://github.com/zyc-cver/LimbSolver/blob/main/videos/028.mp4">028.mp4</a></figcaption></figure>
@@ -118,31 +113,19 @@
       </div>
     </section>
 
-    <section class="wrap section" aria-labelledby="thanks-heading">
-      <div class="heading"><h2 id="thanks-heading">Acknowledgments</h2></div>
-      <p>We thank the <a href="https://zju3dv.github.io/gvhmr/">GVHMR team</a> for releasing their SIGGRAPH Asia 2024 code and pretrained checkpoints. See the <a href="https://github.com/zyc-cver/LimbSolver/blob/main/LICENSE">GVHMR license</a> and <a href="https://github.com/zyc-cver/LimbSolver/blob/main/docs/INSTALL.md">installation guide</a> for the terms and upstream download links.</p>
-    </section>
-
     <section class="wrap section last" id="citation" aria-labelledby="citation-heading">
-      <div class="heading split"><h2 id="citation-heading">Citation</h2><div class="citation-actions"><a href="assets/citations.bib" download>Download BibTeX</a><button type="button" class="button" id="copy-citation" hidden>Copy BibTeX</button></div></div>
-      <p>Please cite LimbSolver and GVHMR if you use this release.</p>
+      <div class="heading"><h2 id="citation-heading">Citation</h2></div>
+      <p class="section-intro">Please cite LimbSolver if you use this release.</p>
       <pre tabindex="0"><code id="bibtex">@inproceedings{limbsolver2027,
   title = {When Left Looks Right: A Plug-and-Play Solver to Correct Limb-Swapping Errors in Monocular Human Motion Capture},
   author = {Zhang, Yongchang and Ouyang, Yun and Bai, Bing and Lin, Zhaowen and Zhang, Haiyang and Ming, Anlong},
   booktitle = {Proceedings of the AAAI Conference on Artificial Intelligence},
   year = {2027}
-}
-
-@inproceedings{shen2024gvhmr,
-  title = {World-Grounded Human Motion Recovery via Gravity-View Coordinates},
-  author = {Shen, Zehong and Pi, Huaijin and Xia, Yan and Cen, Zhi and Peng, Sida and Hu, Zechen and Bao, Hujun and Hu, Ruizhen and Zhou, Xiaowei},
-  booktitle = {SIGGRAPH Asia Conference Proceedings},
-  year = {2024}
 }</code></pre>
+      <div class="citation-actions"><a class="button" href="assets/citations.bib?v=2" download>Download BibTeX</a><button type="button" class="button" id="copy-citation" hidden>Copy BibTeX</button></div>
       <span class="sr-only" id="copy-status" role="status"></span>
     </section>
   </main>
 
-  <footer><div class="wrap footer"><span>LimbSolver · AAAI 2027</span><a href="https://github.com/zyc-cver/LimbSolver">GitHub repository</a></div></footer>
 </body>
 </html>
