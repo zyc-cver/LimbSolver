@@ -1,0 +1,32 @@
+# Large user-provided assets
+inputs/checkpoints/*
+!inputs/checkpoints/README.md
+inputs/**/*.tar.gz
+
+# Generated results
+outputs/*
+!outputs/.gitkeep
+
+# Python / experiment caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.hydra/
+*.egg-info/
+build/
+dist/
+
+# Local environments and editor state
+.env
+.venv/
+env/
+venv/
+.vscode/
+.idea/
+.DS_Store
+
+# Logs and temporary files
+*.log
+tmp/
+tmp*/
