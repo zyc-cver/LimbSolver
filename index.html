@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>LimbSolver | AAAI 2027</title>
-  <meta name="description" content="LimbSolver corrects left–right limb swaps in monocular human motion capture. Accepted at AAAI 2027.">
+  <meta name="description" content="LimbSolver corrects left–right limb swaps in monocular human motion capture. AAAI 2027.">
   <meta name="citation_title" content="When Left Looks Right: A Plug-and-Play Solver to Correct Limb-Swapping Errors in Monocular Human Motion Capture">
   <meta name="citation_author" content="Yongchang Zhang">
   <meta name="citation_author" content="Yun Ouyang">
@@ -14,9 +14,9 @@
   <meta name="citation_author" content="Anlong Ming">
   <meta name="citation_publication_date" content="2027">
   <meta name="citation_conference_title" content="AAAI Conference on Artificial Intelligence">
-  <meta name="citation_pdf_url" content="https://zyc-cver.github.io/LimbSolver/assets/paper.pdf">
+  <meta name="citation_pdf_url" content="https://raw.githubusercontent.com/zyc-cver/LimbSolver/main/paper/AAAI_2027_When_Left_Looks_Right__A_Plug_and_Play_Solver_to_Correct_Limb_Swapping_Errors_in_Monocular_Human_Motion_Capture.pdf">
   <link rel="canonical" href="https://zyc-cver.github.io/LimbSolver/">
-  <link rel="stylesheet" href="styles.css?v=5">
+  <link rel="stylesheet" href="styles.css?v=6">
   <script src="site.js" defer></script>
 </head>
 <body>
@@ -26,9 +26,9 @@
       <a class="wordmark" href="./">LimbSolver</a>
       <div class="nav-links">
         <a href="#demo">Video</a>
-        <a href="#commercial-comparison">Commercial comparison</a>
         <a href="#method">Method</a>
         <a href="#results">Results</a>
+        <a href="#commercial-comparison">Commercial comparison</a>
         <a href="#citation">Citation</a>
       </div>
     </nav>
@@ -50,7 +50,21 @@
         <p><sup>2</sup> School of Computer Science and Artificial Intelligence, Shandong Normal University</p>
       </div>
       <p class="author-notes"><sup>*</sup> Equal contribution <span aria-hidden="true">·</span> <sup>†</sup> Corresponding authors</p>
-      <p class="venue">Accepted at <strong>AAAI 2027</strong></p>
+      <p class="venue">AAAI 2027</p>
+      <nav class="actions" aria-label="Project resources">
+        <a class="button" href="https://github.com/zyc-cver/LimbSolver/tree/main/paper">
+          <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M7 3h7l4 4v14H6V3zM14 3v5h4M9 12h6m-6 4h6"/>
+          </svg>
+          Paper
+        </a>
+        <a class="button" href="https://github.com/zyc-cver/LimbSolver">
+          <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+            <path d="m8 7-5 5 5 5m8-10 5 5-5 5m-3-13-2 16"/>
+          </svg>
+          Code
+        </a>
+      </nav>
     </header>
 
     <section class="wrap" id="demo" aria-labelledby="demo-heading">
@@ -61,20 +75,6 @@
           <a href="assets/limbsolver-demo.mp4">Open the LimbSolver demonstration video</a>
         </video>
         <figcaption class="caption">Comparisons with commercial and academic motion capture systems on sequences with left–right limb swaps. <a href="assets/limbsolver-demo.mp4">Open MP4</a></figcaption>
-      </figure>
-      <nav class="actions" aria-label="Project resources">
-        <a class="button" href="assets/paper.pdf">Paper</a>
-        <a class="button" href="https://github.com/zyc-cver/LimbSolver">Code</a>
-        <a class="button" href="assets/supplement.pdf">Supplement</a>
-      </nav>
-    </section>
-
-    <section class="wrap section" id="commercial-comparison" aria-labelledby="commercial-heading">
-      <div class="heading"><h2 id="commercial-heading">Comparison with commercial motion capture</h2></div>
-      <p class="reading">Across six consecutive frames, we compare the input video with <strong>QuickMagic</strong>, <strong>MetaHuman Animator</strong>, and <strong>GVHMR with LimbSolver</strong>. In the final three frames, both commercial products confuse the left and right leg positions. In this sequence, GVHMR with LimbSolver better preserves those positions and more closely follows the input motion.</p>
-      <figure class="paper-figure commercial-figure">
-        <a href="assets/supplement-figure-10.png"><img src="assets/supplement-figure-10.png" width="1244" height="1055" alt="Six consecutive frames shown in four rows: input video, QuickMagic, MetaHuman Animator, and GVHMR with LimbSolver. Yellow boxes mark leg placement errors in the last three frames of both commercial outputs." loading="lazy"></a>
-        <figcaption>Yellow boxes mark the affected leg positions in frames <i>t</i>+3 through <i>t</i>+5. <a href="assets/supplement.pdf#page=8">Supplementary Figure 10</a></figcaption>
       </figure>
     </section>
 
@@ -102,6 +102,7 @@
         <a href="assets/teaser.png"><img src="assets/teaser.png" alt="Four monocular motion capture pipelines and their outputs. The LimbSolver pipeline maintains plausible left and right limb hypotheses and selects a corrected motion." loading="lazy"></a>
         <figcaption>Comparison with smoothing, temporal optimization, and temporal regression. LimbSolver targets the affected frames and selects a correction using temporal consistency.</figcaption>
       </figure>
+      <div class="heading"><h3 class="comparison-heading">Comparison with academic methods</h3></div>
       <div class="results">
         <figure class="paper-figure">
           <a href="assets/motion-correction.png"><img src="assets/motion-correction.png" alt="Six frames showing leg swaps in ViTPose and GVHMR and the correction produced by GVHMR with LimbSolver." loading="lazy"></a>
@@ -113,13 +114,15 @@
         </figure>
       </div>
       <p class="caption">Yellow outlines mark limb swaps in the 2D keypoints. Cyan outlines mark the corresponding errors in the reconstructed motion.</p>
-      <div class="result-detail" id="subtle-limb-swap">
-        <div class="heading"><h3>Correcting a subtle 2D limb swap</h3></div>
-        <figure class="paper-figure subtle-figure">
-          <a href="assets/supplement-figure-8.png"><img src="assets/supplement-figure-8.png" width="906" height="752" alt="GVHMR before and after LimbSolver. A yellow outline marks swapped 2D leg keypoints and a cyan outline marks the affected 3D reconstruction." loading="lazy"></a>
-          <figcaption>The yellow box marks the 2D swap. The cyan box marks the affected 3D motion, where a full left–right reversal is hard to see. After correction, the reconstructed legs more closely follow the source video. <a href="assets/supplement.pdf#page=7">Supplementary Figure 8</a></figcaption>
-        </figure>
-      </div>
+    </section>
+
+    <section class="wrap section" id="commercial-comparison" aria-labelledby="commercial-heading">
+      <div class="heading"><h2 id="commercial-heading">Comparison with commercial motion capture systems</h2></div>
+      <p class="reading">Across six consecutive frames, we compare the input video with <strong><a href="https://www.quickmagic.ai/">QuickMagic</a></strong>, <strong><a href="https://dev.epicgames.com/documentation/en-us/metahuman/metahuman-animator">MetaHuman Animator</a></strong>, and <strong>GVHMR with LimbSolver</strong>. In the final three frames, both commercial products confuse the left and right leg positions. In this sequence, GVHMR with LimbSolver better preserves those positions and more closely follows the input motion.</p>
+      <figure class="paper-figure commercial-figure">
+        <a href="assets/supplement-figure-10.png"><img src="assets/supplement-figure-10.png" width="1244" height="1055" alt="Six consecutive frames shown in four rows: input video, QuickMagic, MetaHuman Animator, and GVHMR with LimbSolver. Yellow boxes mark leg placement errors in the last three frames of both commercial outputs." loading="lazy"></a>
+        <figcaption>Yellow boxes mark the affected leg positions in frames <i>t</i>+3 through <i>t</i>+5.</figcaption>
+      </figure>
     </section>
 
     <section class="wrap section last" id="citation" aria-labelledby="citation-heading">

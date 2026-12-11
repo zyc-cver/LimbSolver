@@ -43,13 +43,13 @@ h1 { margin: 0; font-size: clamp(1.9rem, 4vw, 2.75rem); font-weight: 640; letter
 .authors sup, .affiliations sup, .author-notes sup { line-height: 0; }
 .author-notes { margin: .35rem 0 0; color: var(--muted); font-size: .875rem; }
 .caption, figcaption, .section-intro { color: var(--muted); }
-.venue { margin: clamp(1.35rem, 3.3vw, 2.55rem) 0 0; font-style: italic; }
+.venue { margin: clamp(1.2rem, 2.6vw, 1.8rem) 0 0; font-weight: 650; }
 
 .actions, .citation-actions { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: .45rem .65rem; }
 .button { display: inline-flex; align-items: center; justify-content: center; min-height: 2.4rem; padding: .3rem .8rem; border: 1px solid #cbd4dd; border-radius: .2rem; background: #fff; color: var(--link); font: inherit; font-size: .925rem; font-weight: 550; text-decoration: none; cursor: pointer; }
 .button:hover { background: var(--shade); }
-.actions { margin: 1.15rem auto 0; gap: .6rem clamp(.55rem, 3vw, 1.25rem); }
-.actions .button { min-height: 2.65rem; padding-inline: clamp(.8rem, 2vw, 1.2rem); border-color: #31546b; background: #31546b; color: #fff; }
+.actions { margin: .8rem auto 0; gap: .6rem clamp(.55rem, 3vw, 1.25rem); }
+.actions .button { gap: .4rem; min-height: 2.65rem; padding-inline: clamp(.8rem, 2vw, 1.2rem); border-color: #31546b; background: #31546b; color: #fff; }
 .actions .button:hover { background: #253e50; }
 
 .demoblock { width: min(100%, 51rem); margin-inline: auto; text-align: center; }
@@ -74,12 +74,9 @@ figcaption { margin-top: .55rem; font-size: .925rem; text-align: center; }
 .steps { margin: 1.15rem 0 0; }
 .steps p { margin: 0; color: var(--muted); font-size: .95rem; }
 .overview { max-width: 57rem; margin: 0 auto 1.5rem; }
-.commercial-figure, .subtle-figure { margin-inline: auto; }
-.commercial-figure { max-width: 52rem; }
-.subtle-figure { max-width: 44rem; }
-.commercial-figure img, .subtle-figure img { border: 1px solid var(--line); }
-.result-detail { margin-top: 2rem; scroll-margin-top: 1rem; }
-.result-detail h3 { font-size: 1.25rem; }
+.commercial-figure { max-width: 52rem; margin-inline: auto; }
+.commercial-figure img { border: 1px solid var(--line); }
+.comparison-heading { font-size: 1.25rem; }
 .citation-actions { margin: 1rem 0 0; }
 pre { margin: 0; padding: 1rem 1.1rem; background: var(--shade); border: 1px solid var(--line); border-radius: .2rem; color: #24313e; font: .875rem / 1.6 Consolas, "Courier New", monospace; white-space: pre-wrap; overflow-wrap: anywhere; }
 .last { margin-bottom: clamp(2.5rem, 6vw, 4rem); }
