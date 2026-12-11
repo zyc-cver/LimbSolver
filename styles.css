@@ -55,7 +55,6 @@ h1 { margin: 0; font-size: clamp(1.9rem, 4vw, 2.75rem); font-weight: 640; letter
 .demoblock { width: min(100%, 51rem); margin-inline: auto; text-align: center; }
 .feature-video { display: block; width: 100%; background: #17191c; aspect-ratio: 16 / 9; }
 .caption { margin: .65rem 0 0; font-size: .925rem; }
-.demoblock .caption a { display: inline-block; margin-left: .25em; }
 
 .section { margin-top: clamp(1.9rem, 4vw, 2.85rem); padding-top: clamp(1.45rem, 3vw, 2rem); border-top: 1px solid var(--line); scroll-margin-top: 1rem; }
 .heading { margin: 0 0 1rem; text-align: center; }
@@ -73,10 +72,8 @@ figcaption { margin-top: .55rem; font-size: .925rem; text-align: center; }
 .results { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .steps { margin: 1.15rem 0 0; }
 .steps p { margin: 0; color: var(--muted); font-size: .95rem; }
-.overview { max-width: 57rem; margin: 0 auto 1.5rem; }
 .commercial-figure { max-width: 52rem; margin-inline: auto; }
 .commercial-figure img { border: 1px solid var(--line); }
-.comparison-heading { font-size: 1.25rem; }
 .citation-actions { margin: 1rem 0 0; }
 pre { margin: 0; padding: 1rem 1.1rem; background: var(--shade); border: 1px solid var(--line); border-radius: .2rem; color: #24313e; font: .875rem / 1.6 Consolas, "Courier New", monospace; white-space: pre-wrap; overflow-wrap: anywhere; }
 .last { margin-bottom: clamp(2.5rem, 6vw, 4rem); }

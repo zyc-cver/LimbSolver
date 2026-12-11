@@ -16,7 +16,7 @@
   <meta name="citation_conference_title" content="AAAI Conference on Artificial Intelligence">
   <meta name="citation_pdf_url" content="https://raw.githubusercontent.com/zyc-cver/LimbSolver/main/paper/AAAI_2027_When_Left_Looks_Right__A_Plug_and_Play_Solver_to_Correct_Limb_Swapping_Errors_in_Monocular_Human_Motion_Capture.pdf">
   <link rel="canonical" href="https://zyc-cver.github.io/LimbSolver/">
-  <link rel="stylesheet" href="styles.css?v=6">
+  <link rel="stylesheet" href="styles.css?v=7">
   <script src="site.js" defer></script>
 </head>
 <body>
@@ -74,13 +74,13 @@
           <source src="assets/limbsolver-demo.mp4" type="video/mp4">
           <a href="assets/limbsolver-demo.mp4">Open the LimbSolver demonstration video</a>
         </video>
-        <figcaption class="caption">Comparisons with commercial and academic motion capture systems on sequences with left–right limb swaps. <a href="assets/limbsolver-demo.mp4">Open MP4</a></figcaption>
+        <figcaption class="caption">Comparisons with commercial and academic motion capture systems on sequences with left–right limb swaps.</figcaption>
       </figure>
     </section>
 
     <section class="wrap section" id="abstract" aria-labelledby="abstract-heading">
       <div class="heading"><h2 id="abstract-heading">Abstract</h2></div>
-      <p class="reading">Monocular human motion capture can confuse the left and right limbs when image evidence is weak, such as during self-occlusion or at low resolution. LimbSolver uses primary and secondary peaks in 2D pose heatmaps to locate potentially affected frames. It generates candidate corrections over short temporal windows and evaluates them with a pretrained temporal motion model to recover consistent limb identities. Experiments on 3DPW, EMDB, AIST++, and limb-swapping videos (LSV) show that the solver improves motion in affected frames while preserving motion quality in unaffected frames.</p>
+      <p class="reading">In monocular human motion capture (MoCap), limb-swapping errors remain a long-standing yet underexplored research problem. Specifically, a limb-swapping error occurs when the left limb is incorrectly placed at the position of the right limb, or vice versa. Such errors occur more frequently in video frames with insufficient visual cues, including but not limited to low resolution, clothing occlusion, and side-view self-occlusion. Existing methods typically retain only the most likely limb position during frame-wise processing, which may convert an uncertain observation into a limb-swapping error. <strong><em>The core challenge</em></strong> of this problem is identifying incorrect limb assignments and recovering temporally consistent limb motion without compromising motion quality in unaffected frames. To address this issue, we propose a plug-and-play solver that models limb position uncertainty via the primary and secondary responses of pose heatmaps, which provide cues for locating potential limb-swapping frames. A temporal motion model evaluates multiple correction candidates to determine the final correction. We also present a new dataset, limb-swapping videos (LSV), where existing methods are prone to generate limb-swapping errors. Extensive experiments on 3DPW, EMDB, AIST++, and LSV show that our approach is effective while preserving motion quality (in unaffected frames) and fills the gap of limb-swapping correction for the MoCap community. Our code is available on <a href="https://zyc-cver.github.io/LimbSolver/">https://zyc-cver.github.io/LimbSolver</a>.</p>
     </section>
 
     <section class="wrap section" id="method" aria-labelledby="method-heading">
@@ -97,12 +97,7 @@
     </section>
 
     <section class="wrap section" id="results" aria-labelledby="results-heading">
-      <div class="heading"><h2 id="results-heading">Qualitative comparisons</h2></div>
-      <figure class="paper-figure overview">
-        <a href="assets/teaser.png"><img src="assets/teaser.png" alt="Four monocular motion capture pipelines and their outputs. The LimbSolver pipeline maintains plausible left and right limb hypotheses and selects a corrected motion." loading="lazy"></a>
-        <figcaption>Comparison with smoothing, temporal optimization, and temporal regression. LimbSolver targets the affected frames and selects a correction using temporal consistency.</figcaption>
-      </figure>
-      <div class="heading"><h3 class="comparison-heading">Comparison with academic methods</h3></div>
+      <div class="heading"><h2 id="results-heading">Comparison with academic methods</h2></div>
       <div class="results">
         <figure class="paper-figure">
           <a href="assets/motion-correction.png"><img src="assets/motion-correction.png" alt="Six frames showing leg swaps in ViTPose and GVHMR and the correction produced by GVHMR with LimbSolver." loading="lazy"></a>
