@@ -10,7 +10,9 @@ Beijing Key Laboratory of Internet of Things and Intelligent Computing, Beijing 
 
 <sup>&#42;</sup> Equal contribution · <sup>†</sup> Corresponding author
 
-[Project Page](https://zyc-cver.github.io/LimbSolver/) · [Paper](paper/) · [Demo](https://zyc-cver.github.io/LimbSolver/#demo) · [Citation](#citation)
+[![Paper](docs/badges/paper.svg)](paper/) [![Project Page](docs/badges/project.svg)](https://zyc-cver.github.io/LimbSolver/)
+
+[Demo](https://zyc-cver.github.io/LimbSolver/#demo) · [Citation](#citation)
 
 LimbSolver corrects left–right limb swaps in monocular human motion capture by keeping alternative 2D keypoint hypotheses and choosing a temporally consistent correction. This release integrates LimbSolver into the pretrained GVHMR pipeline and uses its existing checkpoints at inference time.
 
