@@ -16,7 +16,7 @@
   <meta name="citation_conference_title" content="AAAI Conference on Artificial Intelligence">
   <meta name="citation_pdf_url" content="https://zyc-cver.github.io/LimbSolver/assets/paper.pdf">
   <link rel="canonical" href="https://zyc-cver.github.io/LimbSolver/">
-  <link rel="stylesheet" href="styles.css?v=4">
+  <link rel="stylesheet" href="styles.css?v=5">
   <script src="site.js" defer></script>
 </head>
 <body>
@@ -26,6 +26,7 @@
       <a class="wordmark" href="./">LimbSolver</a>
       <div class="nav-links">
         <a href="#demo">Video</a>
+        <a href="#commercial-comparison">Commercial comparison</a>
         <a href="#method">Method</a>
         <a href="#results">Results</a>
         <a href="#citation">Citation</a>
@@ -37,13 +38,18 @@
     <header class="wrap hero">
       <h1>When Left Looks Right<span class="subtitle"><span class="sr-only">: </span>A Plug-and-Play Solver to Correct Limb-Swapping Errors in Monocular Human Motion Capture</span></h1>
       <p class="authors">
-        <span><a href="https://openreview.net/profile?id=~Yongchang_zhang1">Yongchang Zhang</a></span>
-        <span><a href="https://openreview.net/profile?id=~Yun_Ouyang1">Yun Ouyang</a></span>
-        <span><a href="https://openreview.net/profile?id=~Bing_Bai5">Bing Bai</a></span>
-        <span><a href="https://openreview.net/profile?id=~Zhaowen_Lin1">Zhaowen Lin</a></span>
-        <span><a href="https://openreview.net/profile?id=~Haiyang_Zhang2">Haiyang Zhang</a></span>
-        <span><a href="https://openreview.net/profile?id=~Anlong_Ming1">Anlong Ming</a></span>
+        <span><a href="https://openreview.net/profile?id=~Yongchang_zhang1">Yongchang Zhang</a><sup>1,2,*</sup></span>
+        <span><a href="https://openreview.net/profile?id=~Yun_Ouyang1">Yun Ouyang</a><sup>1,*</sup></span>
+        <span><a href="https://openreview.net/profile?id=~Bing_Bai5">Bing Bai</a><sup>1</sup></span>
+        <span><a href="https://openreview.net/profile?id=~Zhaowen_Lin1">Zhaowen Lin</a><sup>1,†</sup></span>
+        <span><a href="https://openreview.net/profile?id=~Haiyang_Zhang2">Haiyang Zhang</a><sup>1</sup></span>
+        <span><a href="https://openreview.net/profile?id=~Anlong_Ming1">Anlong Ming</a><sup>1,†</sup></span>
       </p>
+      <div class="affiliations">
+        <p><sup>1</sup> Beijing Key Laboratory of Internet of Things and Intelligent Computing, Beijing University of Posts and Telecommunications</p>
+        <p><sup>2</sup> School of Computer Science and Artificial Intelligence, Shandong Normal University</p>
+      </div>
+      <p class="author-notes"><sup>*</sup> Equal contribution <span aria-hidden="true">·</span> <sup>†</sup> Corresponding authors</p>
       <p class="venue">Accepted at <strong>AAAI 2027</strong></p>
     </header>
 
@@ -61,6 +67,15 @@
         <a class="button" href="https://github.com/zyc-cver/LimbSolver">Code</a>
         <a class="button" href="assets/supplement.pdf">Supplement</a>
       </nav>
+    </section>
+
+    <section class="wrap section" id="commercial-comparison" aria-labelledby="commercial-heading">
+      <div class="heading"><h2 id="commercial-heading">Comparison with commercial motion capture</h2></div>
+      <p class="reading">Across six consecutive frames, we compare the input video with <strong>QuickMagic</strong>, <strong>MetaHuman Animator</strong>, and <strong>GVHMR with LimbSolver</strong>. In the final three frames, both commercial products confuse the left and right leg positions. In this sequence, GVHMR with LimbSolver better preserves those positions and more closely follows the input motion.</p>
+      <figure class="paper-figure commercial-figure">
+        <a href="assets/supplement-figure-10.png"><img src="assets/supplement-figure-10.png" width="1244" height="1055" alt="Six consecutive frames shown in four rows: input video, QuickMagic, MetaHuman Animator, and GVHMR with LimbSolver. Yellow boxes mark leg placement errors in the last three frames of both commercial outputs." loading="lazy"></a>
+        <figcaption>Yellow boxes mark the affected leg positions in frames <i>t</i>+3 through <i>t</i>+5. <a href="assets/supplement.pdf#page=8">Supplementary Figure 10</a></figcaption>
+      </figure>
     </section>
 
     <section class="wrap section" id="abstract" aria-labelledby="abstract-heading">
@@ -98,6 +113,13 @@
         </figure>
       </div>
       <p class="caption">Yellow outlines mark limb swaps in the 2D keypoints. Cyan outlines mark the corresponding errors in the reconstructed motion.</p>
+      <div class="result-detail" id="subtle-limb-swap">
+        <div class="heading"><h3>Correcting a subtle 2D limb swap</h3></div>
+        <figure class="paper-figure subtle-figure">
+          <a href="assets/supplement-figure-8.png"><img src="assets/supplement-figure-8.png" width="906" height="752" alt="GVHMR before and after LimbSolver. A yellow outline marks swapped 2D leg keypoints and a cyan outline marks the affected 3D reconstruction." loading="lazy"></a>
+          <figcaption>The yellow box marks the 2D swap. The cyan box marks the affected 3D motion, where a full left–right reversal is hard to see. After correction, the reconstructed legs more closely follow the source video. <a href="assets/supplement.pdf#page=7">Supplementary Figure 8</a></figcaption>
+        </figure>
+      </div>
     </section>
 
     <section class="wrap section last" id="citation" aria-labelledby="citation-heading">

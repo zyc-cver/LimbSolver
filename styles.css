@@ -37,6 +37,11 @@ h1 { margin: 0; font-size: clamp(1.9rem, 4vw, 2.75rem); font-weight: 640; letter
 .authors span { white-space: nowrap; }
 .authors a { color: var(--ink); text-underline-offset: .13em; }
 .authors a:hover { color: var(--link); }
+.authors sup { margin-inline-start: .15em; }
+.affiliations { max-width: 70rem; margin: .45rem auto 0; text-wrap: balance; }
+.affiliations p { margin: 0; }
+.authors sup, .affiliations sup, .author-notes sup { line-height: 0; }
+.author-notes { margin: .35rem 0 0; color: var(--muted); font-size: .875rem; }
 .caption, figcaption, .section-intro { color: var(--muted); }
 .venue { margin: clamp(1.35rem, 3.3vw, 2.55rem) 0 0; font-style: italic; }
 
@@ -69,6 +74,12 @@ figcaption { margin-top: .55rem; font-size: .925rem; text-align: center; }
 .steps { margin: 1.15rem 0 0; }
 .steps p { margin: 0; color: var(--muted); font-size: .95rem; }
 .overview { max-width: 57rem; margin: 0 auto 1.5rem; }
+.commercial-figure, .subtle-figure { margin-inline: auto; }
+.commercial-figure { max-width: 52rem; }
+.subtle-figure { max-width: 44rem; }
+.commercial-figure img, .subtle-figure img { border: 1px solid var(--line); }
+.result-detail { margin-top: 2rem; scroll-margin-top: 1rem; }
+.result-detail h3 { font-size: 1.25rem; }
 .citation-actions { margin: 1rem 0 0; }
 pre { margin: 0; padding: 1rem 1.1rem; background: var(--shade); border: 1px solid var(--line); border-radius: .2rem; color: #24313e; font: .875rem / 1.6 Consolas, "Courier New", monospace; white-space: pre-wrap; overflow-wrap: anywhere; }
 .last { margin-bottom: clamp(2.5rem, 6vw, 4rem); }
