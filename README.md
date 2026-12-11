@@ -2,7 +2,7 @@
 
 **When Left Looks Right: A Plug-and-Play Solver to Correct Limb-Swapping Errors in Monocular Human Motion Capture**
 
-**Accepted at AAAI 2027**
+**AAAI 2027**
 
 [Yongchang Zhang](https://openreview.net/profile?id=~Yongchang_zhang1)<sup>&#42;</sup>, [Yun Ouyang](https://openreview.net/profile?id=~Yun_Ouyang1)<sup>&#42;</sup>, [Bing Bai](https://openreview.net/profile?id=~Bing_Bai5), [Zhaowen Lin](https://openreview.net/profile?id=~Zhaowen_Lin1), [Haiyang Zhang](https://openreview.net/profile?id=~Haiyang_Zhang2), [Anlong Ming](https://openreview.net/profile?id=~Anlong_Ming1)<sup>†</sup>
 
@@ -10,7 +10,7 @@ Beijing Key Laboratory of Internet of Things and Intelligent Computing, Beijing 
 
 <sup>&#42;</sup> Equal contribution · <sup>†</sup> Corresponding author
 
-[Project Page](https://zyc-cver.github.io/LimbSolver/) · [Paper](https://zyc-cver.github.io/LimbSolver/assets/paper.pdf) · [Demo](https://zyc-cver.github.io/LimbSolver/#demo) · [Citation](#citation)
+[Project Page](https://zyc-cver.github.io/LimbSolver/) · [Paper](paper/) · [Demo](https://zyc-cver.github.io/LimbSolver/#demo) · [Citation](#citation)
 
 LimbSolver corrects left–right limb swaps in monocular human motion capture by keeping alternative 2D keypoint hypotheses and choosing a temporally consistent correction. This release integrates LimbSolver into the pretrained GVHMR pipeline and uses its existing checkpoints at inference time.
 
